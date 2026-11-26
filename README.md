@@ -5,7 +5,7 @@
 🎓 Final-Year Data Science Undergraduate at Universiti Malaysia Sabah (UMS)  
 📍 Location: Petaling Jaya, Selangor / Kuala Lumpur, Malaysia  
 💼 Seeking: 24-Week Data Science / Analytics Internship (22 Feb 2027 – 6 Aug 2027)  
-📫 Reach me: [kelseyleejy@gmail.com](mailto:kelseyleejy@gmail.com) | [LinkedIn](www.linkedin.com/in/leejiayee777)
+📫 Reach me: [kelseyleejy@gmail.com](mailto:kelseyleejy@gmail.com) | [LinkedIn: www.linkedin.com/in/leejiayee777]
 
 ---
 
